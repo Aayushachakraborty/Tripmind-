@@ -1,0 +1,6 @@
+{
+  "name": "TripMind",
+  "description": "An intelligent travel experience engine that generates, scores, and dynamically replans trip itineraries based on strict user constraints and real-time signals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
